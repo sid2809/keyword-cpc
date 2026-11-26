@@ -12,7 +12,7 @@ import { readSheet } from "read-excel-file/node";
  * since 2022 with open advisories; distribution moved to the vendor's own CDN.
  */
 
-export const MAX_UPLOAD_BYTES = 15 * 1024 * 1024;
+export const MAX_UPLOAD_BYTES = 100 * 1024 * 1024;
 export const PREVIEW_ROWS = 10;
 
 export type ParsedSheet = {
